@@ -35,7 +35,7 @@ A retail company with several stores wants to understand:
 I loaded the raw dataset into Google BigQuery and cleaned it with SQL.
 I organized the work in three layers, known as the **Medallion Architecture**.
 
-| Layer | In plain words | What happens here |
+| Layer | Steps |
 |-------|----------------|-------------------|
 | **Bronze** | The original files, loaded as-is. Nothing is changed, so I can always go back to the source. |
 | **Silver** | Errors fixed and formats made consistent, so the data can be trusted. |
